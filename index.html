@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Apps — free downloads</title>
+  <meta name="description" content="Free apps I built. Download, install, enjoy. No accounts, no ads, no cost.">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f766e'/%3E%3Crect x='15' y='15' width='15' height='15' rx='4' fill='%23fdf6ec'/%3E%3Crect x='34' y='15' width='15' height='15' rx='4' fill='%23fdf6ec'/%3E%3Crect x='15' y='34' width='15' height='15' rx='4' fill='%23fdf6ec'/%3E%3Crect x='34' y='34' width='15' height='15' rx='4' fill='%23ff6b5a'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="40" height="40">
+            <rect width="64" height="64" rx="16" fill="#0f766e"/>
+            <rect x="15" y="15" width="15" height="15" rx="4" fill="#fdf6ec"/>
+            <rect x="34" y="15" width="15" height="15" rx="4" fill="#fdf6ec"/>
+            <rect x="15" y="34" width="15" height="15" rx="4" fill="#fdf6ec"/>
+            <rect x="34" y="34" width="15" height="15" rx="4" fill="#ff6b5a"/>
+          </svg>
+        </span>
+        <span class="brand-name">My Apps</span>
+      </div>
+      <p class="made-by">Made by ES Digital LTD</p>
+      <h1>Apps I built, free for you.</h1>
+      <p class="hero-text">Small apps that keep your data on your phone. No accounts, no ads, no cost.</p>
+      <div class="hero-facts">
+        <span class="pill" id="app-count">Apps</span>
+        <span class="pill">Free</span>
+        <span class="pill">Android APK</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section aria-labelledby="apps-title">
+      <h2 id="apps-title" class="visually-hidden">Apps</h2>
+      <div class="grid" id="app-grid"></div>
+    </section>
+
+    <section class="help" aria-labelledby="help-title">
+      <h2 id="help-title">How to install an app</h2>
+      <ol>
+        <li><strong>Tap Download.</strong> The APK file saves to your phone.</li>
+        <li><strong>Open the file.</strong> Your phone may ask you to allow installs from your browser. Tap <strong>Allow</strong>, then <strong>Install</strong>.</li>
+        <li><strong>Open the app.</strong> It works right away. Some phones ask you to allow notifications or other permissions the first time.</li>
+      </ol>
+      <p class="note">These apps are not on Google Play. Android shows a warning for apps from outside the Play Store before you install.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>Every app on this page is free. Made with care.</p>
+    </div>
+  </footer>
+
+  <script src="apps.js"></script>
+  <script src="site.js"></script>
+</body>
+</html>
