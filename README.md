@@ -81,7 +81,7 @@ subfolder and **Publish Directory** to `.`.
 
 ## Notes about the APKs
 
-- `ReplyLater.apk` and `Inkbook.apk` are signed release builds.
+- `ReplyLater.apk`, `Inkbook.apk` and `EmberQuest.apk` are signed release builds.
 - `ComingUp.apk`, `Basket.apk` and `OnTrack.apk` are debug builds made by their
   projects. They install and work, but they use the default Android debug key.
   When you have a release build, replace the file in `downloads/` and keep the
