@@ -21,7 +21,7 @@ const APPS = [
     size: "76 KB",
     icon: "icons/inkbook.png",
     file: "downloads/Inkbook.apk",
-    tags: ["For tablets", "Widget available", "Works offline", "No account"],
+    tags: ["For tablets", "Works offline", "No account"],
     extra: {
       label: "Open web version",
       href: "https://site-59886e3cece043748bdfb144ebcbf695.freebuff.page",
