@@ -30,7 +30,7 @@ const APPS = [
   {
     name: "Coming Up",
     description:
-      "Keeps track of renewals, servicing, appointments and birthdays. Everything stays on the phone, so nothing is sent to a server.",
+      "Keeps track of reminders, tasks, birthdays and anniversaries. Everything stays on the phone, so nothing is sent to a server.",
     version: "2.27",
     android: "Android 7+",
     size: "5.4 MB",
