@@ -63,7 +63,7 @@ const APPS = [
   {
     name: "Ember Quest",
     description:
-      "A fantasy adventure role-playing game. Explore 7 maps, fight turn-based battles, defeat bosses, find the Sword of Ember and pick one of two endings. Works offline.",
+      "A fantasy adventure role-playing game. Explore 7 maps, fight turn-based battles, defeat bosses, find the Sword of Ember and pick one of two endings.",
     version: "1.0.0",
     android: "Android 10+",
     size: "65 KB",
