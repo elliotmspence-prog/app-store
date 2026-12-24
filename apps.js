@@ -10,7 +10,7 @@ const APPS = [
     size: "101 KB",
     icon: "icons/reply-later.png",
     file: "downloads/ReplyLater.apk",
-    tags: ["Works offline", "No account"],
+    tags: ["Widget available", "Works offline", "No account"],
   },
   {
     name: "Inkbook",
@@ -21,7 +21,7 @@ const APPS = [
     size: "76 KB",
     icon: "icons/inkbook.png",
     file: "downloads/Inkbook.apk",
-    tags: ["For tablets", "Works offline", "No account"],
+    tags: ["For tablets", "Widget available", "Works offline", "No account"],
     extra: {
       label: "Open web version",
       href: "https://site-59886e3cece043748bdfb144ebcbf695.freebuff.page",
@@ -36,7 +36,7 @@ const APPS = [
     size: "5.4 MB",
     icon: "icons/coming-up.png",
     file: "downloads/ComingUp.apk",
-    tags: ["Works offline", "No account"],
+    tags: ["Widget available", "Works offline", "No account"],
   },
   {
     name: "Basket",
@@ -47,7 +47,7 @@ const APPS = [
     size: "4.6 MB",
     icon: "icons/basket.png",
     file: "downloads/Basket.apk",
-    tags: ["Works offline", "No account"],
+    tags: ["Widget available", "Works offline", "No account"],
   },
   {
     name: "On Track",
@@ -58,6 +58,6 @@ const APPS = [
     size: "35 MB",
     icon: "icons/on-track.png",
     file: "downloads/OnTrack.apk",
-    tags: ["Works offline", "No account"],
+    tags: ["Widget available", "Works offline", "No account"],
   },
 ];
